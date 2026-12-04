@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>브링케어 상담 안내</title>
+<meta name="description" content="세입자 퇴실부터 입실까지, 건물주가 해야 할 과정을 브링케어가 대신합니다.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css">
+<style>
+/* VOICE: 건물주에게 말을 거는 차분하고 믿음직한 안내
+   IDEA: 퇴실 체크리스트를 대신 넘겨받는 업무 카드
+   PICTURE: 회색 '직접 하는 과정' → 파란 '함께하는 과정' 카드 흐름
+   COLOUR & TYPE: 브링 블루 #0F58A0, 네이비 #1F2D3D, 옅은 회청 바탕 / Pretendard
+   LAYOUT: 모바일 한 줄 세로 흐름, 마지막에 상담 신청 버튼 */
+:root{color-scheme:light;--bg:#F3F6FA;--card:#FFFFFF;--ink:#0F1B2D;--sub:#475569;--muted:#64748B;--line:#CBD5E1;--blue:#0F58A0;--blue-d:#0A3F73;--tint:#E3ECF7;--navy:#1F2D3D}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 'Pretendard Variable',Pretendard,-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;word-break:keep-all;overflow-x:clip}
+h1,h2,h3,p{margin:0}
+a{color:inherit}
+.wrap{max-width:680px;margin:0 auto;padding:0 20px}
+.balance{text-wrap:balance}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{text-align:center;padding:96px 0 8px}
+.pill{display:inline-block;font-size:14px;font-weight:700;color:var(--blue);background:var(--tint);padding:7px 16px;border-radius:999px}
+.hero h1,.hero .big{margin-top:18px;font-size:clamp(30px,8.4vw,48px);line-height:1.25;font-weight:900;letter-spacing:-.02em}
+.hero h1 span,.hero .big span{color:var(--blue)}
+.hero .big{margin-top:0}
+.hero h1{color:var(--blue)}
+.dotline{display:flex;flex-direction:column;align-items:center;gap:14px;margin:30px 0}
+.dotline i{display:block;width:6px;height:6px;border-radius:50%;background:#A3B4C8}
+.hero p{margin-top:14px;font-size:17px;color:var(--sub)}
+</style>
+<section class="wrap hero">
+<h1 class="balance">세입자가 나갈 때,<br><span>찝찝하지 않으신가요?</span></h1>
+<p class="balance">어디 하자 생긴 거 아니야?</p>
+<div class="dotline" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+<h2 class="big balance">입실과 퇴실에<br><span>신경 쓰고 계신가요?</span></h2>
+<p class="balance">신경 써야 하는 게 너무 많아..</p>
+</section>
+
+<style>
+.sec{padding-top:44px}
+.sec-h{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:16px}
+.sec-h h2{font-size:24px;font-weight:800;letter-spacing:-.02em}
+.tag{font-size:13px;font-weight:700;padding:5px 11px;border-radius:999px}
+.plain .sec-h h2{color:#334155}
+.plain .tag{color:var(--sub);background:#E2E8F0}
+.grid4{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.g{background:var(--card);border-radius:18px;padding:16px}
+.g h3{display:flex;align-items:center;justify-content:center;height:48px;border:2px solid var(--line);border-radius:12px;font-size:17px;font-weight:800;color:#334155}
+.g.end h3{border:0;background:#E2E8F0}
+.dots{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:6px;font-size:15px;line-height:1.5;color:var(--sub);text-wrap:balance}
+.dots li{display:flex;gap:8px}
+.dots li::before{content:"";flex:none;width:6px;height:6px;margin-top:.62em;border-radius:50%;background:#94A3B8}
+.g.end .dots{color:var(--muted)}
+@media(min-width:600px){.grid4{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.down{display:flex;justify-content:center;padding-top:32px}
+.down span{display:flex;align-items:center;justify-content:center;width:52px;height:52px;border-radius:50%;background:var(--blue)}
+</style>
+<section class="wrap sec plain">
+<div class="sec-h"><h2>일반적인 과정</h2><span class="tag">건물주가 직접</span></div>
+<div class="grid4">
+<div class="g"><h3>퇴실</h3><ul class="dots"><li>계약 연장 여부 확인</li><li>전기·가스 정산</li></ul></div>
+<div class="g"><h3>중개사</h3><ul class="dots"><li>매물 전달</li></ul></div>
+<div class="g"><h3>업체</h3><ul class="dots"><li>입주청소</li><li>보수업체</li></ul></div>
+<div class="g end"><h3>입실</h3></div>
+</div>
+</section>
+<div class="down" aria-hidden="true"><span><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14"/><path d="m6 13 6 6 6-6"/></svg></span></div>
+
+<style>
+.ours .sec-h h2{color:var(--blue)}
+.ours .tag{color:#fff;background:var(--blue)}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.st{position:relative;background:var(--card);border-radius:20px;padding:20px;box-shadow:0 1px 2px rgba(15,27,45,.06),0 8px 24px rgba(15,27,45,.05)}
+.st+.st::before{content:"";position:absolute;left:39px;top:-12px;width:2px;height:12px;background:#B8CAE0}
+.st-h{display:flex;align-items:center;gap:12px}
+.no{flex:none;display:flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:50%;background:var(--blue);color:#fff;font-size:15px;font-weight:800}
+.st h3{font-size:20px;line-height:1.3;font-weight:800}
+.st .dots{margin-top:14px;font-size:16px;color:#334155;gap:8px}
+.st .dots li::before{background:var(--blue)}
+.st.last{background:var(--navy);box-shadow:none}
+.st.last .no{background:#fff;color:var(--navy)}
+.st.last h3{color:#fff}
+.st.last .dots{color:#D5DCE6}
+.st.last .dots li::before{background:#fff}
+@media(min-width:600px){.st{display:grid;grid-template-columns:210px minmax(0,1fr);gap:20px;padding:24px 28px}.st+.st::before{left:47px}.st .dots{margin-top:7px}}
+</style>
+<section class="wrap sec ours">
+<div class="sec-h"><h2>함께하는 과정</h2><span class="tag">브링케어가 대신</span></div>
+<ol class="steps">
+<li class="st"><div class="st-h"><span class="no">01</span><h3>퇴실</h3></div><ul class="dots"><li>계약 연장 여부 확인</li><li>전기·가스 정산</li><li>입실 전 방 상태 기록으로 생활 중 생긴 하자 판단</li></ul></li>
+<li class="st"><div class="st-h"><span class="no">02</span><h3>중개사</h3></div><ul class="dots"><li>기존 연결 중개사가 있다면 그곳에 매물 전달</li><li>또는 브링케어 협력 중개사에 매물 전달</li></ul></li>
+<li class="st"><div class="st-h"><span class="no">03</span><h3>업체</h3></div><ul class="dots"><li>기존 연결 업체가 있다면 그곳에 입주청소 연결</li><li>또는 브링케어 협력 업체에 입주청소 연결</li></ul></li>
+<li class="st"><div class="st-h"><span class="no">04</span><h3>입실 전<br>점검 및 기록</h3></div><ul class="dots"><li>입실 전 방 상태 점검 및 기록 남기기</li><li>분쟁 발생 최소화</li></ul></li>
+<li class="st last"><div class="st-h"><span class="no">05</span><h3>입실</h3></div><ul class="dots"><li>입실 후 발생한 이력까지 지속 관리</li></ul></li>
+</ol>
+</section>
+
+<style>
+.cta{margin-top:48px;background:var(--blue);color:#fff;padding:44px 0 40px}
+.cta .wrap{display:flex;flex-direction:column;align-items:center;text-align:center}
+.cta .pill{color:#fff;background:rgba(255,255,255,.16)}
+.cta h2{margin-top:14px;font-size:clamp(26px,7vw,36px);line-height:1.3;font-weight:900;letter-spacing:-.02em}
+.cta .lead{margin-top:10px;font-size:16px;color:#D6E4F5}
+.main-btn{margin-top:26px;width:100%;display:flex;align-items:center;justify-content:center;gap:10px;min-height:64px;padding:16px 20px;border-radius:16px;background:#fff;color:var(--blue);font-size:20px;font-weight:900;text-decoration:none;box-shadow:0 10px 28px rgba(4,26,52,.28);transition:transform .15s}
+.main-btn:active{transform:scale(.98)}
+.main-btn:focus-visible,.sub-btn:focus-visible{outline:3px solid #FFD166;outline-offset:3px}
+.subs{margin-top:12px;width:100%;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.sub-btn{display:flex;align-items:center;gap:12px;min-height:72px;padding:14px 16px;border-radius:16px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);color:#fff;text-decoration:none;text-align:left}
+.sub-btn i{flex:none;display:flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:12px;background:#fff}
+.sub-btn b{display:block;font-size:13px;font-weight:700;color:#C9DAF0}
+.sub-btn strong{display:block;font-size:18px;font-weight:800;white-space:nowrap}
+.hours{margin-top:18px;font-size:15px;color:#D6E4F5}
+@media(max-width:360px){.subs{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="cta" id="contact">
+<div class="wrap">
+<h2 class="balance">퇴실부터 입실까지,<br>브링케어에 문의하세요</h2>
+<p class="lead balance">신청서를 남겨주시면 담당자가 연락드립니다.</p>
+<a class="main-btn" href="https://forms.gle/JSGuErYporSVMwhc6">
+<svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/><path d="M8 13h8"/><path d="M8 17h5"/></svg>
+온라인 상담 신청하기
+</a>
+<div class="subs">
+<a class="sub-btn" href="tel:15513873">
+<i><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0F58A0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></i>
+<span><b>전화 상담</b><strong>1551-3873</strong></span>
+</a>
+<a class="sub-btn" href="https://pf.kakao.com/_xnaRfX/chat">
+<i><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0F58A0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg></i>
+<span><b>카카오톡 상담</b><strong>브링케어</strong></span>
+</a>
+</div>
+<p class="hours">운영시간 09:00 ~ 20:00</p>
+</div>
+</section>
+
+<style>
+.foot{display:flex;justify-content:center;padding:36px 0 44px}
+.foot svg{width:180px;height:auto;display:block}
+</style>
+<footer class="wrap foot"><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="브링케어 BringCare" width="650" height="126" viewBox="0 0 650 126"><svg x="4" y="4" width="117" height="117" aria-hidden="true" viewBox="106 106 188 188">
+<defs>
+<linearGradient id="tsBg-f" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"></stop><stop offset="1" stop-color="#F1F4F8"></stop></linearGradient>
+<linearGradient id="tsG-f" gradientUnits="userSpaceOnUse" x1="70" y1="70" x2="330" y2="330"><stop offset="0" stop-color="#4C97E3"></stop><stop offset="0.55" stop-color="#0F58A0"></stop><stop offset="1" stop-color="#083766"></stop></linearGradient>
+<filter id="tsFo-f" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#0A3F73" flood-opacity="0.18"></feDropShadow></filter>
+<filter id="tsFi-f" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#0A3F73" flood-opacity="0.28"></feDropShadow></filter>
+<linearGradient id="rimG-f" gradientUnits="userSpaceOnUse" x1="80" y1="80" x2="320" y2="320"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0.95"/><stop offset="0.45" stop-color="#FFFFFF" stop-opacity="0.15"/><stop offset="0.7" stop-color="#FFFFFF" stop-opacity="0"/><stop offset="1" stop-color="#03224A" stop-opacity="0.45"/></linearGradient>
+<linearGradient id="sheen-f" gradientUnits="userSpaceOnUse" x1="70" y1="70" x2="200" y2="200"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0.28"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></linearGradient>
+<clipPath id="glyphClip-f"><path d="M192,192 L192,131 A61,61 0 0 0 131,70 A61,61 0 0 0 70,131 A61,61 0 0 0 131,192 Z"/><path d="M208,192 L208,131 A61,61 0 0 1 269,70 A61,61 0 0 1 330,131 A61,61 0 0 1 269,192 Z"/><path d="M192,208 L192,269 A61,61 0 0 1 131,330 A61,61 0 0 1 70,269 A61,61 0 0 1 131,208 Z"/><path d="M208,208 L211.0,207.9 L213.9,207.9 L216.7,208.0 L219.3,208.3 L221.7,208.7 L224.1,209.2 L226.3,209.9 L228.3,210.7 L230.2,211.7 L232.0,212.8 L233.7,214.0 L235.2,215.4 L325.9,306.1 A14,14 0 0 1 306.1,325.9 L215.4,235.2 L214.0,233.7 L212.8,232.0 L211.7,230.2 L210.7,228.3 L209.9,226.3 L209.2,224.1 L208.7,221.7 L208.3,219.3 L208.0,216.7 L207.9,213.9 L207.9,211.0 Z"/></clipPath>
+<linearGradient id="bgRim-f" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF" stop-opacity="1"/><stop offset="0.5" stop-color="#D9E2EE" stop-opacity="0.6"/><stop offset="1" stop-color="#9FB3CC" stop-opacity="0.7"/></linearGradient>
+<linearGradient id="bgGloss-f" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0.9"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></linearGradient></defs>
+
+<g transform="translate(200 200) scale(0.72) translate(-200 -200)">
+<g>
+<path fill="url(#tsG-f)" d="M192,192 L192,131 A61,61 0 0 0 131,70 A61,61 0 0 0 70,131 A61,61 0 0 0 131,192 Z"></path>
+<path fill="url(#tsG-f)" d="M208,192 L208,131 A61,61 0 0 1 269,70 A61,61 0 0 1 330,131 A61,61 0 0 1 269,192 Z"></path>
+<path fill="url(#tsG-f)" d="M192,208 L192,269 A61,61 0 0 1 131,330 A61,61 0 0 1 70,269 A61,61 0 0 1 131,208 Z"></path>
+<path fill="url(#tsG-f)" d="M208,208 L211.0,207.9 L213.9,207.9 L216.7,208.0 L219.3,208.3 L221.7,208.7 L224.1,209.2 L226.3,209.9 L228.3,210.7 L230.2,211.7 L232.0,212.8 L233.7,214.0 L235.2,215.4 L325.9,306.1 A14,14 0 0 1 306.1,325.9 L215.4,235.2 L214.0,233.7 L212.8,232.0 L211.7,230.2 L210.7,228.3 L209.9,226.3 L209.2,224.1 L208.7,221.7 L208.3,219.3 L208.0,216.7 L207.9,213.9 L207.9,211.0 Z"></path>
+</g>
+<g clip-path="url(#glyphClip-f)"><rect x="0" y="0" width="400" height="400" fill="url(#sheen-f)"/><path d="M192,192 L192,131 A61,61 0 0 0 131,70 A61,61 0 0 0 70,131 A61,61 0 0 0 131,192 Z" fill="none" stroke="url(#rimG-f)" stroke-width="4.5"/><path d="M208,192 L208,131 A61,61 0 0 1 269,70 A61,61 0 0 1 330,131 A61,61 0 0 1 269,192 Z" fill="none" stroke="url(#rimG-f)" stroke-width="4.5"/><path d="M192,208 L192,269 A61,61 0 0 1 131,330 A61,61 0 0 1 70,269 A61,61 0 0 1 131,208 Z" fill="none" stroke="url(#rimG-f)" stroke-width="4.5"/><path d="M208,208 L211.0,207.9 L213.9,207.9 L216.7,208.0 L219.3,208.3 L221.7,208.7 L224.1,209.2 L226.3,209.9 L228.3,210.7 L230.2,211.7 L232.0,212.8 L233.7,214.0 L235.2,215.4 L325.9,306.1 A14,14 0 0 1 306.1,325.9 L215.4,235.2 L214.0,233.7 L212.8,232.0 L211.7,230.2 L210.7,228.3 L209.9,226.3 L209.2,224.1 L208.7,221.7 L208.3,219.3 L208.0,216.7 L207.9,213.9 L207.9,211.0 Z" fill="none" stroke="url(#rimG-f)" stroke-width="4.5"/></g><g fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" stroke-opacity="0.75">
+<path d="M180,180 L119,119"></path>
+<path d="M220,180 L281,119"></path>
+<path d="M180,220 L119,281"></path>
+</g>
+</g>
+</svg><path fill="#0F58A0" d="M154.0 100.35V25.849999999999994H185.4Q192.8 25.849999999999994 198.05 28.39999999999999Q203.3 30.94999999999999 206.15 35.599999999999994Q209.0 40.24999999999999 209.0 46.849999999999994Q209.0 51.94999999999999 206.25 56.39999999999999Q203.5 60.849999999999994 197.5 63.74999999999999V57.44999999999999Q203.0 59.54999999999999 206.2 62.64999999999999Q209.4 65.75 210.7 69.55Q212.0 73.35 212.0 77.55Q212.0 88.25 204.95 94.3Q197.9 100.35 185.4 100.35ZM167.60000000000002 88.35H186.8Q192.10000000000002 88.35 195.25 85.39999999999999Q198.4 82.44999999999999 198.4 77.55Q198.4 72.64999999999999 195.25 69.64999999999999Q192.10000000000002 66.64999999999999 186.8 66.64999999999999H167.60000000000002ZM167.60000000000002 54.74999999999999H186.10000000000002Q190.3 54.74999999999999 192.8 52.3Q195.3 49.849999999999994 195.3 45.94999999999999Q195.3 42.04999999999999 192.8 39.749999999999986Q190.3 37.44999999999999 186.10000000000002 37.44999999999999H167.60000000000002ZM221.50000000000003 100.35V45.94999999999999H233.80000000000004V58.04999999999999L232.80000000000004 56.24999999999999Q234.70000000000005 50.14999999999999 238.75000000000006 47.74999999999999Q242.80000000000004 45.349999999999994 248.50000000000003 45.349999999999994H251.70000000000005V56.94999999999999H247.00000000000003Q241.40000000000003 56.94999999999999 238.00000000000003 60.39999999999999Q234.60000000000002 63.849999999999994 234.60000000000002 70.05V100.35ZM258.40000000000003 100.35V45.94999999999999H271.5V100.35ZM258.40000000000003 39.849999999999994V25.849999999999994H271.5V39.849999999999994ZM283.1 100.35V45.94999999999999H295.4V56.64999999999999L294.4 54.74999999999999Q296.3 49.849999999999994 300.65 47.3Q305.0 44.74999999999999 310.8 44.74999999999999Q316.8 44.74999999999999 321.45000000000005 47.349999999999994Q326.1 49.94999999999999 328.70000000000005 54.599999999999994Q331.3 59.24999999999999 331.3 65.35V100.35H318.2V68.44999999999999Q318.2 64.85 316.79999999999995 62.24999999999999Q315.4 59.64999999999999 312.95 58.19999999999999Q310.5 56.74999999999999 307.2 56.74999999999999Q304.0 56.74999999999999 301.5 58.19999999999999Q299.0 59.64999999999999 297.6 62.24999999999999Q296.2 64.85 296.2 68.44999999999999V100.35ZM368.3 122.35Q362.2 122.35 357.0 120.35Q351.8 118.35 348.05 114.8Q344.3 111.25 342.6 106.44999999999999L354.8 101.85Q356.0 105.64999999999999 359.55 108.0Q363.1 110.35 368.3 110.35Q372.3 110.35 375.35 108.85Q378.40000000000003 107.35 380.1 104.5Q381.8 101.64999999999999 381.8 97.64999999999999V85.25L384.3 88.25Q381.5 93.14999999999999 376.8 95.64999999999999Q372.1 98.14999999999999 366.1 98.14999999999999Q358.5 98.14999999999999 352.5 94.64999999999999Q346.5 91.14999999999999 343.1 85.04999999999998Q339.7 78.94999999999999 339.7 71.35Q339.7 63.64999999999999 343.1 57.64999999999999Q346.5 51.64999999999999 352.4 48.19999999999999Q358.3 44.74999999999999 365.8 44.74999999999999Q371.90000000000003 44.74999999999999 376.55000000000007 47.3Q381.20000000000005 49.849999999999994 384.3 54.64999999999999L382.5 57.94999999999999V45.94999999999999H394.90000000000003V97.64999999999999Q394.90000000000003 104.75 391.45000000000005 110.35Q388.0 115.94999999999999 382.05 119.14999999999999Q376.1 122.35 368.3 122.35ZM367.7 86.05Q371.90000000000003 86.05 375.05000000000007 84.19999999999999Q378.20000000000005 82.35 380.0 79.05Q381.8 75.75 381.8 71.44999999999999Q381.8 67.25 379.95000000000005 63.89999999999999Q378.1 60.54999999999999 374.95000000000005 58.64999999999999Q371.8 56.74999999999999 367.7 56.74999999999999Q363.6 56.74999999999999 360.3 58.64999999999999Q357.0 60.54999999999999 355.15 63.89999999999999Q353.3 67.25 353.3 71.44999999999999Q353.3 75.64999999999999 355.15 78.94999999999999Q357.0 82.25 360.25 84.15Q363.5 86.05 367.7 86.05ZM460.0 101.55Q452.0 101.55 445.25 98.65Q438.5 95.75 433.45000000000005 90.55Q428.40000000000003 85.35 425.6 78.35Q422.8 71.35 422.8 63.04999999999999Q422.8 54.74999999999999 425.55 47.69999999999999Q428.3 40.64999999999999 433.35 35.49999999999999Q438.40000000000003 30.349999999999994 445.20000000000005 27.499999999999993Q452.0 24.64999999999999 460.0 24.64999999999999Q468.0 24.64999999999999 474.35 27.349999999999994Q480.70000000000005 30.049999999999997 485.1 34.49999999999999Q489.5 38.94999999999999 491.40000000000003 44.24999999999999L479.20000000000005 49.94999999999999Q477.1 44.349999999999994 472.1 40.69999999999999Q467.1 37.04999999999999 460.0 37.04999999999999Q453.0 37.04999999999999 447.65 40.349999999999994Q442.3 43.64999999999999 439.35 49.44999999999999Q436.40000000000003 55.24999999999999 436.40000000000003 63.04999999999999Q436.40000000000003 70.85 439.35 76.69999999999999Q442.3 82.55 447.65 85.85Q453.0 89.14999999999999 460.0 89.14999999999999Q467.1 89.14999999999999 472.1 85.5Q477.1 81.85 479.20000000000005 76.25L491.40000000000003 81.94999999999999Q489.5 87.25 485.1 91.69999999999999Q480.70000000000005 96.14999999999999 474.35 98.85Q468.0 101.55 460.0 101.55ZM517.3 101.55Q511.59999999999997 101.55 507.4 99.65Q503.2 97.75 500.9 94.19999999999999Q498.59999999999997 90.64999999999999 498.59999999999997 85.94999999999999Q498.59999999999997 81.44999999999999 500.59999999999997 77.89999999999999Q502.59999999999997 74.35 506.79999999999995 71.94999999999999Q511.0 69.55 517.4 68.55L535.2 65.64999999999999V75.64999999999999L519.9 78.25Q516.0 78.94999999999999 514.1 80.75Q512.2 82.55 512.2 85.44999999999999Q512.2 88.25 514.35 89.9Q516.5 91.55 519.7 91.55Q523.8 91.55 526.95 89.8Q530.1 88.05 531.85 84.94999999999999Q533.6 81.85 533.6 78.14999999999999V64.14999999999999Q533.6 60.64999999999999 530.85 58.29999999999999Q528.1 55.94999999999999 523.6 55.94999999999999Q519.4 55.94999999999999 516.15 58.19999999999999Q512.9 60.44999999999999 511.4 64.14999999999999L500.7 58.94999999999999Q502.3 54.64999999999999 505.75 51.49999999999999Q509.2 48.349999999999994 513.9 46.55Q518.6 44.74999999999999 524.1 44.74999999999999Q530.8 44.74999999999999 535.9 47.19999999999999Q541.0 49.64999999999999 543.85 53.99999999999999Q546.7 58.349999999999994 546.7 64.14999999999999V100.35H534.3V91.05L537.1 90.85Q535.0 94.35 532.1 96.69999999999999Q529.2 99.05 525.5 100.3Q521.8 101.55 517.3 101.55ZM558.3000000000001 100.35V45.94999999999999H570.6V58.04999999999999L569.6 56.24999999999999Q571.5 50.14999999999999 575.55 47.74999999999999Q579.6 45.349999999999994 585.3000000000001 45.349999999999994H588.5V56.94999999999999H583.8000000000001Q578.2 56.94999999999999 574.8000000000001 60.39999999999999Q571.4000000000001 63.849999999999994 571.4000000000001 70.05V100.35ZM620.9999999999999 101.55Q612.5999999999999 101.55 606.3 97.75Q599.9999999999999 93.94999999999999 596.4999999999999 87.44999999999999Q592.9999999999999 80.94999999999999 592.9999999999999 73.05Q592.9999999999999 64.85 596.55 58.49999999999999Q600.0999999999999 52.14999999999999 606.2499999999999 48.44999999999999Q612.3999999999999 44.74999999999999 619.9999999999999 44.74999999999999Q626.3999999999999 44.74999999999999 631.2499999999999 46.849999999999994Q636.0999999999999 48.94999999999999 639.4999999999999 52.64999999999999Q642.8999999999999 56.349999999999994 644.6999999999998 61.099999999999994Q646.4999999999999 65.85 646.4999999999999 71.35Q646.4999999999999 72.75 646.3499999999999 74.25Q646.1999999999999 75.75 645.8 76.85H603.8V66.85H638.3999999999999L632.1999999999999 71.55Q633.0999999999999 66.94999999999999 631.7499999999999 63.349999999999994Q630.3999999999999 59.74999999999999 627.3499999999999 57.64999999999999Q624.3 55.54999999999999 619.9999999999999 55.54999999999999Q615.8999999999999 55.54999999999999 612.6999999999998 57.599999999999994Q609.4999999999999 59.64999999999999 607.8499999999999 63.59999999999999Q606.1999999999999 67.54999999999998 606.5999999999999 73.14999999999999Q606.1999999999999 78.14999999999999 607.9499999999999 82.0Q609.6999999999999 85.85 613.1499999999999 87.94999999999999Q616.5999999999999 90.05 621.0999999999999 90.05Q625.5999999999999 90.05 628.7499999999999 88.15Q631.8999999999999 86.25 633.6999999999999 83.05L644.3 88.25Q642.6999999999999 92.14999999999999 639.3 95.14999999999999Q635.8999999999999 98.14999999999999 631.2499999999999 99.85Q626.5999999999999 101.55 620.9999999999999 101.55Z"/></svg></footer>
+
+</body>
+</html>
